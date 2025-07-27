@@ -5,6 +5,8 @@ import adafruit_dht
 import board
 import requests
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Initialize DHT11 on GPIO 4 (Pin 7)
